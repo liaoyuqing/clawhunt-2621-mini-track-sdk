@@ -1,0 +1,38 @@
+{
+  "name": "clawhunt-mini-track",
+  "version": "0.1.0",
+  "description": "WeChat mini-program tracking SDK: typed track() with automatic common-field injection",
+  "type": "module",
+  "main": "dist/index.min.js",
+  "module": "dist/index.esm.min.js",
+  "types": "dist/types/index.d.ts",
+  "files": [
+    "dist",
+    "src",
+    "README.md"
+  ],
+  "sideEffects": false,
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "pretest": "node scripts/build.mjs",
+    "test": "vitest run",
+    "test:static": "node scripts/build.mjs && vitest run __tests__/static-check.spec.ts",
+    "typecheck": "tsc --noEmit",
+    "typecheck:negative": "node scripts/typecheck-negative.mjs",
+    "size": "node scripts/size-report.mjs",
+    "verify": "node scripts/verify.mjs"
+  },
+  "devDependencies": {
+    "@rollup/plugin-node-resolve": "^15.3.0",
+    "@rollup/plugin-terser": "^0.4.4",
+    "@types/node": "^22.10.2",
+    "rollup": "^4.28.1",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.8"
+  }
+}

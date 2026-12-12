@@ -1,0 +1,16 @@
+$ node node_modules/vitest/vitest.mjs run __tests__/static-check.spec.ts
+
+ RUN  v2.1.9 E:/AI接单/Clawhunt/delivery/work/2621/repo
+
+stdout | __tests__/static-check.spec.ts > AC4: no device identifier collection > reports the scan summary used by docs/checks/ac4-static-check.log
+[static-check] source_files=8 bundle_files=2 forbidden_hits=0
+
+ ✓ __tests__/static-check.spec.ts (7 tests) 21ms
+
+ Test Files  1 passed (1)
+      Tests  7 passed (7)
+   Start at  09:40:33
+   Duration  5.51s (transform 54ms, setup 0ms, collect 53ms, tests 21ms, environment 0ms, prepare 169ms)
+
+
+EXIT=0

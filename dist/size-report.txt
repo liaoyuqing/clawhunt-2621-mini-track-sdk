@@ -1,0 +1,10 @@
+file                     raw(B)  gzip(B)  brotli(B)
+dist/index.min.js           3921     1463      1291
+dist/index.esm.min.js       3895     1475      1308
+
+budget file             dist/index.min.js
+budget bytes            15360 (15 KB)
+measured bytes          3921
+headroom bytes          11439
+console.warn in bundle  0 (expected 0 in a production build)
+result                  PASS

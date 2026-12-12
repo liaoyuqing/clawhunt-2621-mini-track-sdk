@@ -1,0 +1,13 @@
+$ node scripts/typecheck-negative.mjs
+__tests__/type-negative.generated.ts(14,7): error TS2345: Argument of type '"not_exist_event"' is not assignable to parameter of type 'keyof EventMap'.
+__tests__/type-negative.generated.ts(16,64): error TS2353: Object literal may only specify known properties, and 'not_a_prop' does not exist in type '{ resource_id: string; position: number; }'.
+__tests__/type-negative.generated.ts(18,25): error TS2345: Argument of type '{ resource_id: string; }' is not assignable to parameter of type '{ resource_id: string; position: number; }'.
+  Property 'position' is missing in type '{ resource_id: string; }' but required in type '{ resource_id: string; position: number; }'.
+__tests__/type-negative.generated.ts(20,22): error TS2353: Object literal may only specify known properties, and 'form_id' does not exist in type '{ path: string; referrer?: string | undefined; }'.
+__tests__/type-negative.generated.ts(22,23): error TS2322: Type '"email"' is not assignable to type '"wechat" | "sms"'.
+
+tsc exit code = 2 (expected: non-zero)
+diagnostics mention "not_exist_event" = true
+NEGATIVE CONTROL PASSED: undefined event name is a compile error
+
+EXIT=0

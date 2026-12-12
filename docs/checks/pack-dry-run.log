@@ -1,0 +1,42 @@
+$ npm pack --dry-run
+EXIT=0
+node.exe : npm notice
+At line:1 char:1
++ & "E:\node-v26/node.exe" "E:\node-v26/node_modules/npm/bin/npm-cli.js ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (npm notice:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+npm notice package: clawhunt-mini-track@0.1.0
+npm notice Tarball Contents
+npm notice 3.9kB dist/index.esm.min.js
+npm notice 3.9kB dist/index.min.js
+npm notice 386B dist/size-report.txt
+npm notice 737B dist/types/env.d.ts
+npm notice 980B dist/types/event-map.d.ts
+npm notice 1.0kB dist/types/index.d.ts
+npm notice 517B dist/types/session.d.ts
+npm notice 550B dist/types/system.d.ts
+npm notice 1.5kB dist/types/tracker.d.ts
+npm notice 174B dist/types/uuid.d.ts
+npm notice 1.2kB dist/types/wx.d.ts
+npm notice 1.1kB package.json
+npm notice 733B src/env.ts
+npm notice 1.2kB src/event-map.ts
+npm notice 1.2kB src/index.ts
+npm notice 987B src/session.ts
+npm notice 1.3kB src/system.ts
+npm notice 7.0kB src/tracker.ts
+npm notice 495B src/uuid.ts
+npm notice 1.2kB src/wx.ts
+npm notice Tarball Details
+npm notice name: clawhunt-mini-track
+npm notice version: 0.1.0
+npm notice filename: clawhunt-mini-track-0.1.0.tgz
+npm notice package size: 7.7 kB
+npm notice unpacked size: 30.0 kB
+npm notice shasum: 8ba926b4f3ce88615ef6cd3996c649e958c38ed1
+npm notice integrity: sha512-nkxBzaVQmzzMr[...]UTtezVuo8i3Ng==
+npm notice total files: 20
+npm notice
+clawhunt-mini-track-0.1.0.tgz

@@ -1,0 +1,9 @@
+{
+  "extends": "./tsconfig.json",
+  "include": [
+    "__tests__/type-negative.generated.ts"
+  ],
+  "compilerOptions": {
+    "noEmit": true
+  }
+}
