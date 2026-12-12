@@ -86,7 +86,7 @@ a development warning.
 | --- | --- |
 | `ts` | `Date.now()` at track time (ms) |
 | `event_id` | RFC 4122 v4 UUID generated in-process (`src/uuid.ts`) |
-| `session_id` | created at init, rotated when the app returns from more than 30 minutes in background |
+| `session_id` | created at init, rotated when the app returns after 30 minutes or more in background |
 | `page` | top `route` of `getCurrentPages()`, `unknown` when unavailable |
 | `app_version` | `init({ appVersion })` |
 | `sdk_version` | `SDK_VERSION` (`0.1.0`) |
@@ -96,7 +96,7 @@ a development warning.
 
 `session_id` rotation rule: the hide time is recorded on `AppHide`; `AppShow`
 compares it with the current time and rotates only when the app was away
-strictly longer than 30 minutes (29 min keeps it, 30 min keeps it, 31 min
+30 minutes or longer (29 min keeps it, 30 min rotates, 31 min
 rotates, all covered in `__tests__/session.spec.ts`).
 
 ## Privacy: what is deliberately not collected
@@ -127,8 +127,8 @@ Measured on the committed bundles (`dist/size-report.txt`):
 
 | file | raw | gzip | brotli |
 | --- | --- | --- | --- |
-| `dist/index.min.js` (CommonJS) | 3921 B | 1463 B | 1291 B |
-| `dist/index.esm.min.js` (ES module) | 3895 B | 1475 B | 1308 B |
+| `dist/index.min.js` (CommonJS) | 4538 B | 1719 B | 1534 B |
+| `dist/index.esm.min.js` (ES module) | 4512 B | 1721 B | 1542 B |
 
 Budget is 15360 B (15 KB) for the minified bundle; the gate fails the build when
 the raw byte count exceeds it or when a `console.warn` survives into `dist`.

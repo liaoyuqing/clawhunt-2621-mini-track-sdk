@@ -2,6 +2,6 @@ AC | item | expected | actual | evidence
 AC1 | unit tests: common-field injection + session_id reset | all pass | 33 passed / 0 failed | docs/checks/ac1-unit-tests.log
 AC2 | tsc --noEmit (typed track calls compile) | EXIT=0 | EXIT=0 | docs/checks/ac2-typecheck.log
 AC2 | control group: undefined event name must fail tsc | tsc EXIT!=0, mentions not_exist_event | tsc EXIT=2, mentions=true | docs/checks/ac2-typecheck-negative.log
-AC3 | minified size budget | <= 15360 bytes | 4537 bytes, PASS | docs/checks/ac3-build-size.log; dist/size-report.txt
+AC3 | minified size budget | <= 15360 bytes | 4538 bytes, PASS | docs/checks/ac3-build-size.log; dist/size-report.txt
 AC4 | device-identifier API scan (src + dist) | 0 hits | source_files=8 bundle_files=2 forbidden_hits=0 | docs/checks/ac4-static-check.log
 - | console.warn in production bundle | 0 | 0 | dist/size-report.txt

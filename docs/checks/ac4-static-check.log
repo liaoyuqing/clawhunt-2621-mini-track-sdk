@@ -5,12 +5,12 @@ $ node node_modules/vitest/vitest.mjs run __tests__/static-check.spec.ts
 stdout | __tests__/static-check.spec.ts > AC4: no device identifier collection > reports the scan summary used by docs/checks/ac4-static-check.log
 [static-check] source_files=8 bundle_files=2 forbidden_hits=0
 
- ✓ __tests__/static-check.spec.ts (7 tests) 19ms
+ ✓ __tests__/static-check.spec.ts (7 tests) 24ms
 
  Test Files  1 passed (1)
       Tests  7 passed (7)
-   Start at  10:08:30
-   Duration  3.47s (transform 50ms, setup 0ms, collect 52ms, tests 19ms, environment 0ms, prepare 76ms)
+   Start at  10:17:38
+   Duration  6.34s (transform 58ms, setup 0ms, collect 58ms, tests 24ms, environment 0ms, prepare 195ms)
 
 
 EXIT=0

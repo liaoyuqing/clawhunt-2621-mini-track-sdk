@@ -5,13 +5,13 @@ $ node node_modules/rollup/dist/bin/rollup -c
 $ node scripts/size-report.mjs 
 --- size report ---
 file                     raw(B)  gzip(B)  brotli(B)
-dist/index.min.js           4537     1719      1532
-dist/index.esm.min.js       4511     1718      1541
+dist/index.min.js           4538     1719      1534
+dist/index.esm.min.js       4512     1721      1542
 
 budget file             dist/index.min.js
 budget bytes            15360 (15 KB)
-measured bytes          4537
-headroom bytes          10823
+measured bytes          4538
+headroom bytes          10822
 console.warn in bundle  0 (expected 0 in a production build)
 result                  PASS
 

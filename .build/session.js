@@ -4,8 +4,8 @@ import { uuidv4 } from './uuid';
  * session_id lifecycle:
  * - created once when the SDK is initialised (app launch);
  * - the hide timestamp is recorded on AppHide;
- * - on AppShow the session is rotated only when the app stayed in background
- *   strictly longer than 30 minutes.
+ * - on AppShow the session is rotated when the app stayed in background
+ *   for 30 minutes or longer (>= 30 minutes).
  */
 export class SessionManager {
     constructor(now = () => Date.now(), create = uuidv4) {
@@ -25,7 +25,7 @@ export class SessionManager {
             return;
         const awayMs = this.now() - this.hiddenAt;
         this.hiddenAt = null;
-        if (awayMs > SESSION_RESET_MS)
+        if (awayMs >= SESSION_RESET_MS)
             this.current = this.create();
     }
 }

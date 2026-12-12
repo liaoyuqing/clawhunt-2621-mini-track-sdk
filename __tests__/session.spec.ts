@@ -38,7 +38,7 @@ describe('session_id lifecycle', () => {
     expect(created).toHaveLength(1);
   });
 
-  it('keeps the id when the app comes back after exactly 30 minutes', () => {
+  it('starts a new session when the app comes back after exactly 30 minutes', () => {
     const { clock, created, manager } = buildManager();
     const original = manager.id;
 
@@ -46,8 +46,8 @@ describe('session_id lifecycle', () => {
     clock.now = BASE_TS + SESSION_RESET_MS;
     manager.onShow();
 
-    expect(manager.id).toBe(original);
-    expect(created).toHaveLength(1);
+    expect(manager.id).not.toBe(original);
+    expect(created).toHaveLength(2);
   });
 
   it('starts a new session when the app comes back after 31 minutes', () => {
